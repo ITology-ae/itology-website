@@ -1287,3 +1287,15 @@ section#home.page-top.person-top, body[data-page-office="db"] section#home.page-
 .footer-ids { display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; font-size: .78rem; color: rgba(255,255,255,.55); margin-bottom: 1.4rem; }
 .footer-ids span { white-space: normal; }
 .footer-legal + .footer-ids + .footer-bottom { border-top: 0; padding-top: 0; }
+
+/* ===== Third team member: centred under the first two; LinkedIn buttons ===== */
+.lead-grid > .lead-card:last-child:nth-child(odd) { grid-column: 1 / -1; width: 100%; max-width: calc(50% - 11px); justify-self: center; }
+@media (max-width: 980px) { .lead-grid > .lead-card:last-child:nth-child(odd) { max-width: none; } }
+.lead-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: auto; }
+.lead-actions .lead-btn { margin-top: 0; }
+.lead-li, .person-li { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; text-decoration: none; transition: background .2s, color .2s, border-color .2s; }
+.lead-li { padding: .55rem .9rem; border-radius: 10px; font-size: .85rem; color: #0a66c2; border: 1px solid rgba(10,102,194,.3); background: #fff; }
+.lead-li:hover { background: #0a66c2; color: #fff; border-color: #0a66c2; }
+.lead-li svg, .person-li svg { width: 16px; height: 16px; }
+.person-li { margin-top: 6px; padding: .6rem 1rem; border-radius: 10px; font-size: .9rem; color: #fff; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); }
+.person-li:hover { background: #fff; color: #0a66c2; }

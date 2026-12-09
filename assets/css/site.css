@@ -1299,3 +1299,11 @@ section#home.page-top.person-top, body[data-page-office="db"] section#home.page-
 .lead-li svg, .person-li svg { width: 16px; height: 16px; }
 .person-li { margin-top: 6px; padding: .6rem 1rem; border-radius: 10px; font-size: .9rem; color: #fff; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); }
 .person-li:hover { background: #fff; color: #0a66c2; }
+
+/* "Practice at a Glance": numbers on top, names below; no broken words */
+.hero-stat-val { overflow-wrap: normal; white-space: nowrap; line-height: 1.15; }
+.hero-stat-item { display: flex; flex-direction: column; justify-content: center; gap: .35rem; min-height: 104px; }
+.hero-stat-lbl { line-height: 1.45; }
+.hero-stat-item.is-word .hero-stat-val { font-size: clamp(.95rem, 1.5vw, 1.12rem); color: #fff; letter-spacing: .02em; }
+.hero-stat-item.is-word { background: rgba(59,130,246,.07); border-color: rgba(96,165,250,.22); }
+html[dir="rtl"] .hero-stat-val { direction: ltr; text-align: right; unicode-bidi: plaintext; }

@@ -1307,3 +1307,8 @@ section#home.page-top.person-top, body[data-page-office="db"] section#home.page-
 .hero-stat-item.is-word .hero-stat-val { font-size: clamp(.95rem, 1.5vw, 1.12rem); color: #fff; letter-spacing: .02em; }
 .hero-stat-item.is-word { background: rgba(59,130,246,.07); border-color: rgba(96,165,250,.22); }
 html[dir="rtl"] .hero-stat-val { direction: ltr; text-align: right; unicode-bidi: plaintext; }
+
+/* Team members under the leadership cards */
+.sub-team { margin-top: 56px; padding-top: 44px; border-top: 1px solid rgba(8,24,64,.1); scroll-margin-top: 90px; }
+.sub-team-head { display: grid; justify-items: center; gap: 8px; text-align: center; margin-bottom: 26px; }
+.sub-team-head p { margin: 0; color: var(--text-muted); }
